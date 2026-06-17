@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Store</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons (Icons) -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="logo">
+            <i class='bx bx-game' ></i>
+            <span>PLAY<span>STORE</span></span>
+        </div>
+
+        <div class="nav-menu">
+            <a href="#" class="nav-item active">
+                <i class='bx bxs-home' ></i>
+                <span>Home</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class='bx bx-category' ></i>
+                <span>Categories</span>
+            </a>
+            <a href="#" class="nav-item">
+                <i class='bx bx-library' ></i>
+                <span>My Library</span>
+            </a>
+        </div>
+
+        <div class="fast-launch-section">
+            <h4 class="section-subtitle">FAST LAUNCH</h4>
+            <div class="fast-launch-list">
+                <div class="fast-launch-item">
+                    <div class="fl-icon minecraft"></div>
+                    <span>Minecraft</span>
+                </div>
+                <div class="fast-launch-item">
+                    <div class="fl-icon rdr2"></div>
+                    <span>Red Dead Redemption 2</span>
+                </div>
+                <div class="fast-launch-item">
+                    <div class="fl-icon farcry"></div>
+                    <span>Far Cry 6</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="downloading-widget">
+            <div class="dl-info">
+                <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co1r7f.png" alt="Cyberpunk" class="dl-thumb">
+                <div class="dl-text">
+                    <h5>Cyberpunk 2077</h5>
+                    <span>Downloading... 68%</span>
+                </div>
+            </div>
+            <div class="dl-progress-bar">
+                <div class="dl-progress" style="width: 68%;"></div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        
+        <!-- Topbar -->
+        <header class="topbar">
+            <div class="search-bar">
+                <i class='bx bx-search'></i>
+                <input type="text" placeholder="Search for games...">
+                <button class="filter-btn"><i class='bx bx-slider-alt'></i></button>
+            </div>
+
+            <div class="user-actions">
+                <button class="icon-btn"><i class='bx bx-heart' ></i></button>
+                <button class="icon-btn cart-btn">
+                    <i class='bx bx-shopping-bag' ></i>
+                    <span class="badge">5</span>
+                </button>
+                <div class="user-profile">
+                    <img src="https://i.pravatar.cc/150?img=68" alt="Profile">
+                    <div class="user-info">
+                        <span class="username">Winotikk</span>
+                        <span class="view-profile">View profile</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic View Container -->
+        <div class="scroll-container">
+            
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-bg">
+                    <!-- Cards de fundo para o efeito de carrossel da imagem de inspiração -->
+                    <div class="hero-card shadow-card-1"></div>
+                    <div class="hero-card shadow-card-2"></div>
+                    
+                    <div class="hero-card main-card">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_1080p/ar42t.jpg" alt="League of Legends" class="hero-image">
+                        <div class="hero-content">
+                            <span class="heart-icon-overlay"><i class='bx bxs-heart'></i></span>
+                            <div class="hero-text-block">
+                                <h2>LEAGUE <span>OF</span><br>LEGENDS</h2>
+                                <p>Become a legend. Choose a champion, learn his skills, beat opponents in 5v5...</p>
+                                <div class="hero-buttons">
+                                    <button class="btn-primary">PRE-ORDER</button>
+                                    <button class="btn-play"><i class='bx bx-play'></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Games Section -->
+            <section class="games-section">
+                <div class="section-header">
+                    <h3>Games with discounts</h3>
+                    <a href="#" class="view-all">View all <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+
+                <div class="games-grid" id="discount-games-grid">
+                    <!-- JS will inject cards here -->
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
